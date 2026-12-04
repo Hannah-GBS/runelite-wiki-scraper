@@ -46420,7 +46420,7 @@
     "version": null
   },
   {
-    "examineText": "This bone belongs in a museum!",
+    "examineText": "This belongs in a museum!",
     "group": "Unicorn bone",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -46440,17 +46440,6 @@
     "name": "Giant rat bone",
     "url": "https://oldschool.runescape.wiki/w/Giant_rat_bone%23Unpolished",
     "version": "Unpolished"
-  },
-  {
-    "examineText": "A nice pot of bony vinegar.",
-    "group": "Giant bat wing in vinegar",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 7825,
-    "name": "Giant bat wing in vinegar",
-    "url": "https://oldschool.runescape.wiki/w/Giant_bat_wing_in_vinegar",
-    "version": null
   },
   {
     "examineText": "A nice pot of bony vinegar.",
@@ -46484,6 +46473,17 @@
     "name": "Giant bat wing",
     "url": "https://oldschool.runescape.wiki/w/Giant_bat_wing%23Unpolished",
     "version": "Unpolished"
+  },
+  {
+    "examineText": "A nice pot of bony vinegar.",
+    "group": "Giant bat wing in vinegar",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 7828,
+    "name": "Giant bat wing in vinegar",
+    "url": "https://oldschool.runescape.wiki/w/Giant_bat_wing_in_vinegar",
+    "version": null
   },
   {
     "examineText": "This belongs in a museum!",
@@ -47338,7 +47338,7 @@
     "isDefaultVersion": true,
     "isMembers": true,
     "isTradeable": false,
-    "itemID": 7905,
+    "itemID": 7906,
     "name": "Cave goblin skull in vinegar",
     "url": "https://oldschool.runescape.wiki/w/Cave_goblin_skull_in_vinegar",
     "version": null
@@ -56551,7 +56551,7 @@
     "version": null
   },
   {
-    "examineText": "For catching insects...",
+    "examineText": "For catching insects....",
     "group": "Insect net",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -74432,7 +74432,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 13179,
-    "name": "Vet'ion Jr.",
+    "name": "Vet'ion jr.",
     "url": "https://oldschool.runescape.wiki/w/Vet%27ion_Jr.%23Normal",
     "version": "Normal"
   },
@@ -74443,7 +74443,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 13180,
-    "name": "Vet'ion Jr.",
+    "name": "Vet'ion jr.",
     "url": "https://oldschool.runescape.wiki/w/Vet%27ion_Jr.%23Reborn",
     "version": "Reborn"
   },
@@ -87765,8 +87765,8 @@
     "isTradeable": false,
     "itemID": 21539,
     "name": "Heat-proof vessel",
-    "url": "https://oldschool.runescape.wiki/w/Heat-proof_vessel",
-    "version": null
+    "url": "https://oldschool.runescape.wiki/w/Heat-proof_vessel%23Item",
+    "version": "Item"
   },
   {
     "examineText": "This would be useful for blocking things.",
@@ -107723,6 +107723,17 @@
     "version": "Mole-rat"
   },
   {
+    "examineText": "Prevents the water from evaporating!",
+    "group": "Heat-proof vessel",
+    "isDefaultVersion": false,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 25615,
+    "name": "Large water container",
+    "url": "https://oldschool.runescape.wiki/w/Heat-proof_vessel%23Interface",
+    "version": "Interface"
+  },
+  {
     "examineText": "Made from the unearthly material, barronite. This one is broken.",
     "group": "Barronite mace",
     "isDefaultVersion": false,
@@ -109192,7 +109203,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 25836,
-    "name": "Little Parasite",
+    "name": "Little parasite",
     "url": "https://oldschool.runescape.wiki/w/Little_Nightmare%23Parasite",
     "version": "Parasite"
   },
@@ -147769,7 +147780,7 @@
     "isMembers": true,
     "isTradeable": true,
     "itemID": 33428,
-    "name": "Trinket of vengeance",
+    "name": "Trinket of vengeance (2)",
     "url": "https://oldschool.runescape.wiki/w/Trinket_of_vengeance%23%282%29",
     "version": "(2)"
   },
@@ -147780,7 +147791,7 @@
     "isMembers": true,
     "isTradeable": true,
     "itemID": 33431,
-    "name": "Trinket of vengeance",
+    "name": "Trinket of vengeance (1)",
     "url": "https://oldschool.runescape.wiki/w/Trinket_of_vengeance%23%281%29",
     "version": "(1)"
   },
@@ -148811,7 +148822,7 @@
     "examineText": "A tarnished longsword, not fit for a lord.",
     "group": "Tarnished longsword",
     "isDefaultVersion": true,
-    "isMembers": true,
+    "isMembers": false,
     "isTradeable": false,
     "itemID": 33677,
     "name": "Tarnished longsword",
@@ -148822,7 +148833,7 @@
     "examineText": "A tarnished spear, not fit for a lord.",
     "group": "Tarnished spear",
     "isDefaultVersion": true,
-    "isMembers": true,
+    "isMembers": false,
     "isTradeable": false,
     "itemID": 33679,
     "name": "Tarnished spear",
@@ -148833,7 +148844,7 @@
     "examineText": "A tarnished 2h sword, not fit for a lord.",
     "group": "Tarnished 2h sword",
     "isDefaultVersion": true,
-    "isMembers": true,
+    "isMembers": false,
     "isTradeable": false,
     "itemID": 33681,
     "name": "Tarnished 2h sword",
@@ -148844,7 +148855,7 @@
     "examineText": "A tarnished battleaxe, not fit for a lord.",
     "group": "Tarnished battleaxe",
     "isDefaultVersion": true,
-    "isMembers": true,
+    "isMembers": false,
     "isTradeable": false,
     "itemID": 33683,
     "name": "Tarnished battleaxe",
@@ -148855,7 +148866,7 @@
     "examineText": "A tarnished halberd, not fit for a lord.",
     "group": "Tarnished halberd",
     "isDefaultVersion": true,
-    "isMembers": true,
+    "isMembers": false,
     "isTradeable": false,
     "itemID": 33685,
     "name": "Tarnished halberd",
@@ -149051,13 +149062,13 @@
   },
   {
     "examineText": "A tome of experience that awards 30,000 XP per chapter.",
-    "group": "Tome of Experience (The Blood Moon Rises)",
+    "group": "Tome of experience (The Blood Moon Rises)",
     "isDefaultVersion": true,
     "isMembers": true,
     "isTradeable": false,
     "itemID": 33715,
-    "name": "Tome of Experience",
-    "url": "https://oldschool.runescape.wiki/w/Tome_of_Experience_%28The_Blood_Moon_Rises%29",
+    "name": "Tome of experience",
+    "url": "https://oldschool.runescape.wiki/w/Tome_of_experience_%28The_Blood_Moon_Rises%29",
     "version": null
   },
   {
@@ -149424,7 +149435,7 @@
     "version": null
   },
   {
-    "examineText": "It could be filled with something.",
+    "examineText": "This could be filled with something.",
     "group": "Empty syringe",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153131,7 +153142,7 @@
     "version": "Black & white"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "They have a royal air to them.",
     "group": "Corgi",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153142,7 +153153,7 @@
     "version": "Tan"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "They have a royal air to them.",
     "group": "Corgi",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153153,7 +153164,7 @@
     "version": "Fawn"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "They have a royal air to them.",
     "group": "Corgi",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153329,7 +153340,7 @@
     "version": "Toasted"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Independent, but likes to be included.",
     "group": "Shiba",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153340,7 +153351,7 @@
     "version": "Tan"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Independent, but likes to be included.",
     "group": "Shiba",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153351,7 +153362,7 @@
     "version": "White"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Independent, but likes to be included.",
     "group": "Shiba",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153395,7 +153406,7 @@
     "version": "Black"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Slightly less, but still portable.",
     "group": "Yorkie",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153406,7 +153417,7 @@
     "version": "Brown"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Slightly less, but still portable.",
     "group": "Yorkie",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153417,7 +153428,7 @@
     "version": "White"
   },
   {
-    "examineText": "Small but mighty.",
+    "examineText": "Slightly less, but still portable.",
     "group": "Yorkie",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153426,17 +153437,6 @@
     "name": "Yorkie",
     "url": "https://oldschool.runescape.wiki/w/Yorkie%23Golden",
     "version": "Golden"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Goat ribs",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34502,
-    "name": "Goat ribs",
-    "url": "https://oldschool.runescape.wiki/w/Goat_ribs%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "A lovable bundle of energy.",
@@ -153450,17 +153450,6 @@
     "version": "Golden"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Hill giant bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34504,
-    "name": "Hill giant bone",
-    "url": "https://oldschool.runescape.wiki/w/Hill_giant_bone%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "A lovable bundle of energy.",
     "group": "Labrador puppy",
     "isDefaultVersion": false,
@@ -153470,17 +153459,6 @@
     "name": "Labrador puppy",
     "url": "https://oldschool.runescape.wiki/w/Labrador_puppy%23Chocolate",
     "version": "Chocolate"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Infernal mage bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34506,
-    "name": "Infernal mage bone",
-    "url": "https://oldschool.runescape.wiki/w/Infernal_mage_bone%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "A lovable bundle of energy.",
@@ -153494,17 +153472,6 @@
     "version": "Black"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Lizardman bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34508,
-    "name": "Lizardman bone",
-    "url": "https://oldschool.runescape.wiki/w/Lizardman_bone%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "Wearing a lovely coat to keep warm.",
     "group": "Husky puppy",
     "isDefaultVersion": true,
@@ -153514,17 +153481,6 @@
     "name": "Husky puppy",
     "url": "https://oldschool.runescape.wiki/w/Husky_puppy%23Black_%26_white",
     "version": "Black & white"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Lynx bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34510,
-    "name": "Lynx bone",
-    "url": "https://oldschool.runescape.wiki/w/Lynx_bone%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "Wearing a lovely coat to keep warm.",
@@ -153538,17 +153494,6 @@
     "version": "Grey"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Minotaur bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34512,
-    "name": "Minotaur bone",
-    "url": "https://oldschool.runescape.wiki/w/Minotaur_bone%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "Wearing a lovely coat to keep warm.",
     "group": "Husky puppy",
     "isDefaultVersion": false,
@@ -153558,17 +153503,6 @@
     "name": "Husky puppy",
     "url": "https://oldschool.runescape.wiki/w/Husky_puppy%23Chocolate",
     "version": "Chocolate"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Ork skull",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34514,
-    "name": "Ork skull",
-    "url": "https://oldschool.runescape.wiki/w/Ork_skull%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "Pocket sized.",
@@ -153582,17 +153516,6 @@
     "version": "Tan"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Sorebones bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34516,
-    "name": "Sorebones bone",
-    "url": "https://oldschool.runescape.wiki/w/Sorebones_bone%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "Pocket sized.",
     "group": "Chihuahua puppy",
     "isDefaultVersion": false,
@@ -153602,17 +153525,6 @@
     "name": "Chihuahua puppy",
     "url": "https://oldschool.runescape.wiki/w/Chihuahua_puppy%23White",
     "version": "White"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Tortoise bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34518,
-    "name": "Tortoise bone",
-    "url": "https://oldschool.runescape.wiki/w/Tortoise_bone%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "Pocket sized.",
@@ -153626,17 +153538,6 @@
     "version": "Toasted"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Turoth leg",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34520,
-    "name": "Turoth leg",
-    "url": "https://oldschool.runescape.wiki/w/Turoth_leg%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "A bottomless well of energy.",
     "group": "Border Collie puppy",
     "isDefaultVersion": true,
@@ -153648,17 +153549,6 @@
     "version": "Chocolate"
   },
   {
-    "examineText": "This needs a good polish.",
-    "group": "Ugthanki ribs",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34522,
-    "name": "Ugthanki ribs",
-    "url": "https://oldschool.runescape.wiki/w/Ugthanki_ribs%23Unpolished",
-    "version": "Unpolished"
-  },
-  {
     "examineText": "A bottomless well of energy.",
     "group": "Border Collie puppy",
     "isDefaultVersion": false,
@@ -153668,17 +153558,6 @@
     "name": "Border collie puppy",
     "url": "https://oldschool.runescape.wiki/w/Border_Collie_puppy%23Merle",
     "version": "Merle"
-  },
-  {
-    "examineText": "This needs a good polish.",
-    "group": "Wallasalki bone",
-    "isDefaultVersion": true,
-    "isMembers": true,
-    "isTradeable": false,
-    "itemID": 34524,
-    "name": "Wallasalki bone",
-    "url": "https://oldschool.runescape.wiki/w/Wallasalki_bone%23Unpolished",
-    "version": "Unpolished"
   },
   {
     "examineText": "A bottomless well of energy.",
@@ -153857,7 +153736,7 @@
     "version": "Toasted"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "So loud for something so small.",
     "group": "Shiba puppy",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153868,7 +153747,7 @@
     "version": "Tan"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "So loud for something so small.",
     "group": "Shiba puppy",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153879,7 +153758,7 @@
     "version": "White"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "So loud for something so small.",
     "group": "Shiba puppy",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153890,7 +153769,7 @@
     "version": "Toasted"
   },
   {
-    "examineText": "The folds on its face are adorable.",
+    "examineText": "A joy to behold.",
     "group": "Spaniel puppy",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153901,18 +153780,18 @@
     "version": "Fawn"
   },
   {
-    "examineText": "The folds on its face are adorable.",
+    "examineText": "A joy to behold.",
     "group": "Spaniel puppy",
     "isDefaultVersion": false,
     "isMembers": true,
     "isTradeable": false,
-    "itemID": 34566,
+    "itemID": 34565,
     "name": "Spaniel puppy",
     "url": "https://oldschool.runescape.wiki/w/Spaniel_puppy%23Brown",
     "version": "Brown"
   },
   {
-    "examineText": "The folds on its face are adorable.",
+    "examineText": "A joy to behold.",
     "group": "Spaniel puppy",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153923,7 +153802,7 @@
     "version": "Black"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "Portable.",
     "group": "Yorkie puppy",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -153934,7 +153813,7 @@
     "version": "Brown"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "Portable.",
     "group": "Yorkie puppy",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -153945,7 +153824,7 @@
     "version": "White"
   },
   {
-    "examineText": "Pocket sized.",
+    "examineText": "Portable.",
     "group": "Yorkie puppy",
     "isDefaultVersion": false,
     "isMembers": true,
@@ -154447,8 +154326,8 @@
     "isTradeable": false,
     "itemID": 34646,
     "name": "Orion",
-    "url": "https://oldschool.runescape.wiki/w/Orion%23Orion",
-    "version": "Orion"
+    "url": "https://oldschool.runescape.wiki/w/Orion",
+    "version": null
   },
   {
     "examineText": "A message from the Alliance.",
@@ -154605,7 +154484,7 @@
     "version": null
   },
   {
-    "examineText": "Bolts chiseled from powerful crystals.",
+    "examineText": "Bolts chiselled from powerful crystals.",
     "group": "Ascension bolts",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -155172,7 +155051,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 34812,
-    "name": "Antique lamp (A New Leaf)",
+    "name": "Antique lamp",
     "url": "https://oldschool.runescape.wiki/w/Antique_lamp_%28A_New_Leaf%29",
     "version": null
   },
@@ -155254,7 +155133,7 @@
     "version": null
   },
   {
-    "examineText": "A Starch's final form.",
+    "examineText": "Starch's final form.",
     "group": "Perfect potato",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -155287,7 +155166,7 @@
     "version": null
   },
   {
-    "examineText": "A Prayer to Brassica Prime that humbly requests that your crops will grow faster.",
+    "examineText": "A prayer to Brassica Prime that humbly requests that your crops will grow faster.",
     "group": "Prayer to Brassica",
     "isDefaultVersion": true,
     "isMembers": true,
@@ -156233,6 +156112,138 @@
     "version": "Unpolished"
   },
   {
+    "examineText": "This needs a good polish.",
+    "group": "Goat ribs",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35002,
+    "name": "Goat ribs",
+    "url": "https://oldschool.runescape.wiki/w/Goat_ribs%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Hill giant bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35004,
+    "name": "Hill giant bone",
+    "url": "https://oldschool.runescape.wiki/w/Hill_giant_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Infernal mage bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35006,
+    "name": "Infernal mage bone",
+    "url": "https://oldschool.runescape.wiki/w/Infernal_mage_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Lizardman bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35008,
+    "name": "Lizardman bone",
+    "url": "https://oldschool.runescape.wiki/w/Lizardman_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Lynx bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35010,
+    "name": "Lynx bone",
+    "url": "https://oldschool.runescape.wiki/w/Lynx_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Minotaur bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35012,
+    "name": "Minotaur bone",
+    "url": "https://oldschool.runescape.wiki/w/Minotaur_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Ork skull",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35014,
+    "name": "Ork skull",
+    "url": "https://oldschool.runescape.wiki/w/Ork_skull%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Sorebones bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35016,
+    "name": "Sorebones bone",
+    "url": "https://oldschool.runescape.wiki/w/Sorebones_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Tortoise bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35018,
+    "name": "Tortoise bone",
+    "url": "https://oldschool.runescape.wiki/w/Tortoise_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Turoth leg",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35020,
+    "name": "Turoth leg",
+    "url": "https://oldschool.runescape.wiki/w/Turoth_leg%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Ugthanki ribs",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35022,
+    "name": "Ugthanki ribs",
+    "url": "https://oldschool.runescape.wiki/w/Ugthanki_ribs%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
+    "examineText": "This needs a good polish.",
+    "group": "Wallasalki bone",
+    "isDefaultVersion": true,
+    "isMembers": true,
+    "isTradeable": false,
+    "itemID": 35024,
+    "name": "Wallasalki bone",
+    "url": "https://oldschool.runescape.wiki/w/Wallasalki_bone%23Unpolished",
+    "version": "Unpolished"
+  },
+  {
     "examineText": "A restorative root from the Archive.",
     "group": "Guthixian root",
     "isDefaultVersion": true,
@@ -156294,7 +156305,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35039,
-    "name": "Graceful hood (Fremennik)",
+    "name": "Graceful hood",
     "url": "https://oldschool.runescape.wiki/w/Graceful_hood_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156305,7 +156316,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35041,
-    "name": "Graceful hood (Fremennik)",
+    "name": "Graceful hood",
     "url": "https://oldschool.runescape.wiki/w/Graceful_hood_%28Fremennik%29%23Worn",
     "version": "Worn"
   },
@@ -156316,7 +156327,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35042,
-    "name": "Graceful cape (Fremennik)",
+    "name": "Graceful cape",
     "url": "https://oldschool.runescape.wiki/w/Graceful_cape_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156327,7 +156338,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35044,
-    "name": "Graceful cape (Fremennik)",
+    "name": "Graceful cape",
     "url": "https://oldschool.runescape.wiki/w/Graceful_cape_%28Fremennik%29%23Worn",
     "version": "Worn"
   },
@@ -156338,7 +156349,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35045,
-    "name": "Graceful top (Fremennik)",
+    "name": "Graceful top",
     "url": "https://oldschool.runescape.wiki/w/Graceful_top_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156349,7 +156360,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35047,
-    "name": "Graceful top (Fremennik)",
+    "name": "Graceful top",
     "url": "https://oldschool.runescape.wiki/w/Graceful_top_%28Fremennik%29%23Worn",
     "version": "Worn"
   },
@@ -156360,7 +156371,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35048,
-    "name": "Graceful legs (Fremennik)",
+    "name": "Graceful legs",
     "url": "https://oldschool.runescape.wiki/w/Graceful_legs_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156371,7 +156382,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35050,
-    "name": "Graceful legs (Fremennik)",
+    "name": "Graceful legs",
     "url": "https://oldschool.runescape.wiki/w/Graceful_legs_%28Fremennik%29%23Worn",
     "version": "Worn"
   },
@@ -156382,7 +156393,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35051,
-    "name": "Graceful gloves (Fremennik)",
+    "name": "Graceful gloves",
     "url": "https://oldschool.runescape.wiki/w/Graceful_gloves_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156393,7 +156404,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35053,
-    "name": "Graceful gloves (Fremennik)",
+    "name": "Graceful gloves",
     "url": "https://oldschool.runescape.wiki/w/Graceful_gloves_%28Fremennik%29%23Worn",
     "version": "Worn"
   },
@@ -156404,7 +156415,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35054,
-    "name": "Graceful boots (Fremennik)",
+    "name": "Graceful boots",
     "url": "https://oldschool.runescape.wiki/w/Graceful_boots_%28Fremennik%29%23Inventory",
     "version": "Inventory"
   },
@@ -156415,7 +156426,7 @@
     "isMembers": true,
     "isTradeable": false,
     "itemID": 35056,
-    "name": "Graceful boots (Fremennik)",
+    "name": "Graceful boots",
     "url": "https://oldschool.runescape.wiki/w/Graceful_boots_%28Fremennik%29%23Worn",
     "version": "Worn"
   },

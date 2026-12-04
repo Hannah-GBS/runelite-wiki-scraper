@@ -8786,14 +8786,14 @@
     },
     "skills": [
       {
-        "boostable": "",
+        "boostable": "No",
         "experience": "10",
         "level": "54",
         "name": "Fletching"
       }
     ],
     "ticks": "5",
-    "tools": "knife"
+    "tools": "Knife"
   },
   {
     "materials": [
@@ -13523,7 +13523,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "4",
     "tools": "Captain's log (The Graveyard)"
   },
   {
@@ -15018,7 +15018,7 @@
     "output": {
       "image": "Blade of Saeldor.png",
       "name": "Blade of Saeldor",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">81,697,094</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">80,380,642</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -21104,7 +21104,7 @@
     "output": {
       "image": "Bow of Faerdhinen.png",
       "name": "Bow of Faerdhinen",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">77,200,476</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">76,298,213</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -69554,13 +69554,14 @@
     },
     "skills": [
       {
-        "boostable": "",
+        "boostable": "No",
         "experience": "1",
         "level": "55",
         "name": "Runecraft"
       }
     ],
-    "ticks": "5"
+    "ticks": "5",
+    "tools": ""
   },
   {
     "facilities": "Chaos Altar",
@@ -117267,7 +117268,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "0",
     "tools": "Hammer, Chisel"
   },
   {
