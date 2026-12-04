@@ -17470,7 +17470,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Common",
+        "rarity": "1/2",
         "source": "Ascension rocks"
       },
       {
@@ -43973,15 +43973,7 @@
         "quantityHigh": 200,
         "quantityLow": 100,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 250,
-        "quantityLow": 150,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -43989,7 +43981,15 @@
         "quantityHigh": 300,
         "quantityLow": 200,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 250,
+        "quantityLow": 150,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "115,118,122,127,158",
@@ -68544,15 +68544,7 @@
         "quantityHigh": 48,
         "quantityLow": 14,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 110,
-        "quantityLow": 44,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -68560,7 +68552,15 @@
         "quantityHigh": 144,
         "quantityLow": 100,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 110,
+        "quantityLow": 44,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "111",
@@ -85028,6 +85028,20 @@
     ],
     "group": "Common tench",
     "name": "Common tench"
+  },
+  {
+    "dropSources": [
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Always",
+        "source": "Cabbage (scenery)"
+      }
+    ],
+    "group": "Communication cabbage",
+    "name": "Communication cabbage"
   },
   {
     "dropSources": [
@@ -101687,6 +101701,20 @@
   {
     "dropSources": [
       {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Chest (The Graveyard)"
+      }
+    ],
+    "group": "Dusty ownership note",
+    "name": "Dusty ownership note"
+  },
+  {
+    "dropSources": [
+      {
         "dropLevel": "15",
         "dropType": "mining",
         "quantityHigh": 1,
@@ -115784,7 +115812,7 @@
         "dropType": "thieving",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Unknown",
+        "rarity": "Uncommon",
         "source": "Chest (Prison of R\u00e6un)"
       }
     ],
@@ -115954,7 +115982,7 @@
         "dropType": "thieving",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Unknown",
+        "rarity": "Rare",
         "source": "Chest (Prison of R\u00e6un)"
       }
     ],
@@ -121142,6 +121170,14 @@
         "quantityLow": 1,
         "rarity": "200/1,036",
         "source": "Plundered salvage"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Skeleton (The Graveyard, scenery)"
       },
       {
         "dropLevel": "",
@@ -135626,15 +135662,7 @@
         "quantityHigh": 10,
         "quantityLow": 3,
         "rarity": "1/2",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 13,
-        "quantityLow": 7,
-        "rarity": "1/2",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -135642,7 +135670,15 @@
         "quantityHigh": 20,
         "quantityLow": 10,
         "rarity": "1/2",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 13,
+        "quantityLow": 7,
+        "rarity": "1/2",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "111",
@@ -152176,15 +152212,7 @@
         "quantityHigh": 10,
         "quantityLow": 3,
         "rarity": "1/2",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 13,
-        "quantityLow": 7,
-        "rarity": "1/2",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -152192,7 +152220,15 @@
         "quantityHigh": 20,
         "quantityLow": 10,
         "rarity": "1/2",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 13,
+        "quantityLow": 7,
+        "rarity": "1/2",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "111",
@@ -153110,15 +153146,7 @@
         "quantityHigh": 5,
         "quantityLow": 2,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 7,
-        "quantityLow": 3,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -153126,7 +153154,15 @@
         "quantityHigh": 10,
         "quantityLow": 5,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 7,
+        "quantityLow": 3,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "301",
@@ -163516,15 +163552,7 @@
         "quantityHigh": 24,
         "quantityLow": 7,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 55,
-        "quantityLow": 22,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -163532,7 +163560,15 @@
         "quantityHigh": 72,
         "quantityLow": 50,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 55,
+        "quantityLow": 22,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "13",
@@ -191227,6 +191263,14 @@
         "source": "Brutal green dragon"
       },
       {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Chest (The Graveyard)"
+      },
+      {
         "dropLevel": "303",
         "dropType": "combat",
         "quantityHigh": 25,
@@ -213427,15 +213471,7 @@
         "quantityHigh": 150,
         "quantityLow": 50,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 380,
-        "quantityLow": 120,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -213443,7 +213479,15 @@
         "quantityHigh": 660,
         "quantityLow": 370,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 380,
+        "quantityLow": 120,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "127",
@@ -218285,15 +218329,7 @@
         "quantityHigh": 35,
         "quantityLow": 2,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 65,
-        "quantityLow": 30,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -218301,7 +218337,15 @@
         "quantityHigh": 80,
         "quantityLow": 60,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 65,
+        "quantityLow": 30,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "127",
@@ -224125,7 +224169,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "1/68,120",
+        "rarity": "1/66,120",
         "source": "Ascension rocks"
       },
       {
@@ -225571,6 +225615,14 @@
         "quantityLow": 23,
         "rarity": "11/330",
         "source": "Chest (The Fractured Archive)#Standard"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 2,
+        "quantityLow": 2,
+        "rarity": "Once",
+        "source": "Chest (The Graveyard)"
       },
       {
         "dropLevel": "",
@@ -236975,6 +237027,14 @@
       {
         "dropLevel": "",
         "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Chest (The Graveyard)"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
         "quantityHigh": 256,
         "quantityLow": 5,
         "rarity": "1/27",
@@ -238784,6 +238844,20 @@
     ],
     "group": "Scrapey tree logs",
     "name": "Scrapey tree logs"
+  },
+  {
+    "dropSources": [
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Skeleton (The Graveyard, scenery)"
+      }
+    ],
+    "group": "Scratched note",
+    "name": "Scratched note"
   },
   {
     "dropSources": [
@@ -241354,15 +241428,7 @@
         "quantityHigh": 50,
         "quantityLow": 5,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 100,
-        "quantityLow": 50,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -241370,7 +241436,15 @@
         "quantityHigh": 150,
         "quantityLow": 100,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 100,
+        "quantityLow": 50,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "33",
@@ -247812,6 +247886,20 @@
     ],
     "group": "Soft clay",
     "name": "Soft clay"
+  },
+  {
+    "dropSources": [
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Once",
+        "source": "Chest (The Graveyard)"
+      }
+    ],
+    "group": "Soggy ownership note",
+    "name": "Soggy ownership note"
   },
   {
     "dropSources": [
@@ -277481,7 +277569,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "2/32,768",
         "source": "Ascension rocks"
       },
       {
@@ -278749,7 +278837,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "16/32,768",
         "source": "Ascension rocks"
       },
       {
@@ -280635,7 +280723,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "8/32,768",
         "source": "Ascension rocks"
       },
       {
@@ -281689,7 +281777,7 @@
         "dropType": "mining",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "32/32,768",
         "source": "Ascension rocks"
       },
       {
@@ -290533,15 +290621,7 @@
         "quantityHigh": 20,
         "quantityLow": 10,
         "rarity": "Always",
-        "source": "Reward token"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 30,
-        "quantityLow": 15,
-        "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Blue token"
       },
       {
         "dropLevel": "",
@@ -290549,7 +290629,15 @@
         "quantityHigh": 40,
         "quantityLow": 20,
         "rarity": "Always",
-        "source": "Reward token"
+        "source": "Reward token#Red token"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 30,
+        "quantityLow": 15,
+        "rarity": "Always",
+        "source": "Reward token#Yellow token"
       },
       {
         "dropLevel": "127",
