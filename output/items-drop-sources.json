@@ -21838,7 +21838,7 @@
       {
         "dropLevel": "",
         "dropType": "reward",
-        "quantityHigh": 37,
+        "quantityHigh": 38,
         "quantityLow": 34,
         "rarity": "11/330",
         "source": "Chest (The Fractured Archive)#Standard"
@@ -24180,12 +24180,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/512",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/512",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       }
     ],
     "group": "Bellator vestige",
@@ -40789,12 +40797,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "Always",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "7",
@@ -51125,12 +51133,12 @@
         "source": "Dire gryphon"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 3,
         "quantityLow": 1,
         "rarity": "1/37.9",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -56403,12 +56411,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 2,
         "quantityLow": 2,
         "rarity": "1/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -59365,12 +59373,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "9/720",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "3/720",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       },
       {
         "dropLevel": "1",
@@ -59381,28 +59397,52 @@
         "source": "Fishing spot (The Stranglewood)"
       },
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "9/768",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "3/768",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       },
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "9/512",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "3/512",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       },
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "9/1,088",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "3/1,088",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Chromium ingot",
@@ -59823,7 +59863,7 @@
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/137",
         "source": "Fishing spot (The Stranglewood)"
       },
       {
@@ -60037,7 +60077,7 @@
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/1,166",
         "source": "Fishing spot (The Stranglewood)"
       },
       {
@@ -60251,7 +60291,7 @@
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/6,861",
         "source": "Fishing spot (The Stranglewood)"
       },
       {
@@ -60465,7 +60505,7 @@
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/2,264",
         "source": "Fishing spot (The Stranglewood)"
       },
       {
@@ -60695,7 +60735,7 @@
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/1,372",
         "source": "Fishing spot (The Stranglewood)"
       },
       {
@@ -62555,12 +62595,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/90",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "13",
@@ -63393,12 +63433,12 @@
         "source": "Eduard"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "26",
@@ -72111,9 +72151,9 @@
       {
         "dropLevel": "65",
         "dropType": "thieving",
-        "quantityHigh": 19792,
-        "quantityLow": 10047,
-        "rarity": "20/100",
+        "quantityHigh": 20000,
+        "quantityLow": 10000,
+        "rarity": "1/5",
         "source": "Chest (Prison of R\u00e6un)"
       },
       {
@@ -73709,20 +73749,20 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 3,
         "quantityLow": 3,
         "rarity": "38/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 25,
         "quantityLow": 25,
         "rarity": "1/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -88777,7 +88817,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/40",
-        "source": "Magic tree"
+        "source": "Magic tree#Prifddinas"
       },
       {
         "dropLevel": "50",
@@ -103683,7 +103723,7 @@
       {
         "dropLevel": "",
         "dropType": "reward",
-        "quantityHigh": 3662,
+        "quantityHigh": 3719,
         "quantityLow": 3009,
         "rarity": "11/330",
         "source": "Chest (The Fractured Archive)#Standard"
@@ -103969,12 +104009,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 4,
         "quantityLow": 4,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -105415,12 +105455,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -109408,7 +109448,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Camphor tree (Farming)"
+        "source": "Camphor tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "",
@@ -109416,7 +109456,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Ironwood tree (Farming)"
+        "source": "Ironwood tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "75",
@@ -109424,7 +109464,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Magic tree"
+        "source": "Magic tree#Varlamore"
       },
       {
         "dropLevel": "50",
@@ -109432,7 +109472,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Mahogany tree"
+        "source": "Mahogany tree#Varlamore"
       },
       {
         "dropLevel": "45",
@@ -109440,7 +109480,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Maple tree"
+        "source": "Maple tree#Varlamore"
       },
       {
         "dropLevel": "15",
@@ -109448,7 +109488,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Oak tree"
+        "source": "Oak tree#Varlamore"
       },
       {
         "dropLevel": "",
@@ -109456,7 +109496,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Rosewood tree (Farming)"
+        "source": "Rosewood tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "35",
@@ -109464,7 +109504,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Teak tree"
+        "source": "Teak tree#Varlamore"
       },
       {
         "dropLevel": "30",
@@ -109472,7 +109512,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/400",
-        "source": "Willow tree"
+        "source": "Willow tree#Varlamore"
       },
       {
         "dropLevel": "60",
@@ -109913,12 +109953,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/1,088",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,088",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Executioner's axe head",
@@ -110421,12 +110469,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/720",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/720",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       }
     ],
     "group": "Eye of the Duke",
@@ -112426,12 +112482,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 6,
         "quantityLow": 6,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "35",
@@ -114195,12 +114251,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "5/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "26",
@@ -115812,7 +115868,7 @@
         "dropType": "thieving",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Uncommon",
+        "rarity": "1/36",
         "source": "Chest (Prison of R\u00e6un)"
       }
     ],
@@ -115982,7 +116038,7 @@
         "dropType": "thieving",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "Rare",
+        "rarity": "1/200",
         "source": "Chest (Prison of R\u00e6un)"
       }
     ],
@@ -117003,12 +117059,12 @@
   {
     "dropSources": [
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       }
     ],
     "group": "Gardening boots",
@@ -121177,7 +121233,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "Once",
-        "source": "Skeleton (The Graveyard, scenery)"
+        "source": "Skeleton (The Graveyard, scenery)#Gold ring"
       },
       {
         "dropLevel": "",
@@ -124085,12 +124141,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/248.2",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -126785,12 +126841,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/372.4",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -129551,12 +129607,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/496.5",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -132195,12 +132251,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/46.5",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -134729,12 +134785,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/106.4",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -137333,12 +137389,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/186.2",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -139955,12 +140011,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/297.9",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -142737,12 +142793,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/496.5",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -145375,12 +145431,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/62.1",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -148089,12 +148145,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/135.4",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -151255,12 +151311,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/82.7",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -153398,7 +153454,7 @@
         "dropLevel": "",
         "dropType": "reward",
         "quantityHigh": 24,
-        "quantityLow": 20,
+        "quantityLow": 18,
         "rarity": "1/30",
         "source": "Monumental chest"
       },
@@ -175269,12 +175325,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/768",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/768",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       }
     ],
     "group": "Leviathan's lure",
@@ -179111,7 +179175,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/966",
-        "source": "Camphor tree (Farming)"
+        "source": "Camphor tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "1",
@@ -179167,7 +179231,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/7,652",
-        "source": "Fishing spot (big net, harpoon)#Big net"
+        "source": "Fishing spot (big net, harpoon)#Big net (Varlamore)"
       },
       {
         "dropLevel": "76",
@@ -179175,7 +179239,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/548",
-        "source": "Fishing spot (big net, harpoon)#Harpoon"
+        "source": "Fishing spot (big net, harpoon)#Harpoon (Varlamore)"
       },
       {
         "dropLevel": "40",
@@ -179183,7 +179247,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/774",
-        "source": "Fishing spot (cage, harpoon)#Cage"
+        "source": "Fishing spot (cage, harpoon)#Cage (Varlamore)"
       },
       {
         "dropLevel": "35",
@@ -179191,23 +179255,23 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,718",
-        "source": "Fishing spot (cage, harpoon)#Harpoon"
+        "source": "Fishing spot (cage, harpoon)#Harpoon (Varlamore)"
       },
       {
-        "dropLevel": "",
-        "dropType": "fishing",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/5,802",
-        "source": "Fishing spot (small net, bait)#Varlamore"
-      },
-      {
-        "dropLevel": "",
+        "dropLevel": "5,10",
         "dropType": "fishing",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/7,040",
-        "source": "Fishing spot (small net, bait)#Varlamore"
+        "source": "Fishing spot (small net, bait)#Bait (Varlamore)"
+      },
+      {
+        "dropLevel": "1,15",
+        "dropType": "fishing",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "1/5,802",
+        "source": "Fishing spot (small net, bait)#Small net (Varlamore)"
       },
       {
         "dropLevel": "40",
@@ -179231,7 +179295,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/482",
-        "source": "Ironwood tree (Farming)"
+        "source": "Ironwood tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "75",
@@ -179239,7 +179303,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/482",
-        "source": "Magic tree"
+        "source": "Magic tree#Varlamore"
       },
       {
         "dropLevel": "50",
@@ -179247,7 +179311,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,470",
-        "source": "Mahogany tree"
+        "source": "Mahogany tree#Varlamore"
       },
       {
         "dropLevel": "45",
@@ -179255,7 +179319,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,479",
-        "source": "Maple tree"
+        "source": "Maple tree#Varlamore"
       },
       {
         "dropLevel": "55",
@@ -179271,7 +179335,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,407",
-        "source": "Oak tree"
+        "source": "Oak tree#Varlamore"
       },
       {
         "dropLevel": "25",
@@ -179279,7 +179343,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,038",
-        "source": "Rod Fishing spot (lure, bait)#Bait"
+        "source": "Rod Fishing spot (lure, bait)#Bait (Varlamore)"
       },
       {
         "dropLevel": "20",
@@ -179287,7 +179351,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/6,157",
-        "source": "Rod Fishing spot (lure, bait)#Fly fishing"
+        "source": "Rod Fishing spot (lure, bait)#Fly fishing (Varlamore)"
       },
       {
         "dropLevel": "38",
@@ -179295,7 +179359,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/918",
-        "source": "Rod Fishing spot (lure, bait)#Stripy feathers"
+        "source": "Rod Fishing spot (lure, bait)#Stripy feathers (Varlamore)"
       },
       {
         "dropLevel": "",
@@ -179303,7 +179367,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/482",
-        "source": "Rosewood tree (Farming)"
+        "source": "Rosewood tree (Farming)#Varlamore"
       },
       {
         "dropLevel": "85",
@@ -179327,7 +179391,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,762",
-        "source": "Teak tree"
+        "source": "Teak tree#Varlamore"
       },
       {
         "dropLevel": "1",
@@ -179343,7 +179407,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,117",
-        "source": "Tree"
+        "source": "Tree#Varlamore"
       },
       {
         "dropLevel": "30",
@@ -179351,7 +179415,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,928",
-        "source": "Willow tree"
+        "source": "Willow tree#Varlamore"
       },
       {
         "dropLevel": "60",
@@ -182402,12 +182466,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/720",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/720",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       }
     ],
     "group": "Magus vestige",
@@ -185333,12 +185405,12 @@
   {
     "dropSources": [
       {
-        "dropLevel": "35",
+        "dropLevel": "",
         "dropType": "woodcutting",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "Always",
-        "source": "Teak tree"
+        "source": "Teak tree#Shimmering Atoll"
       }
     ],
     "group": "Medallion fragment",
@@ -186124,12 +186196,12 @@
         "source": "Farmer#Free-to-play"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 9,
         "quantityLow": 9,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "20",
@@ -194138,6 +194210,20 @@
     ],
     "group": "Moonlight moth wing",
     "name": "Moonlight moth wing"
+  },
+  {
+    "dropSources": [
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Always",
+        "source": "Bookshelf (Moonrise Brewery and Winery)"
+      }
+    ],
+    "group": "Moonrise wines (book)",
+    "name": "Moonrise wines (book)"
   },
   {
     "dropSources": [
@@ -203956,12 +204042,12 @@
         "source": "Dire gryphon"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 3,
         "quantityLow": 1,
         "rarity": "1/19",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -211663,12 +211749,12 @@
         "source": "Farmer (Varlamore)"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 4,
         "quantityLow": 1,
         "rarity": "1/9.5",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -213268,7 +213354,7 @@
       {
         "dropLevel": "",
         "dropType": "reward",
-        "quantityHigh": 1632,
+        "quantityHigh": 1633,
         "quantityLow": 1404,
         "rarity": "6/330",
         "source": "Chest (The Fractured Archive)#Standard"
@@ -214494,12 +214580,12 @@
         "source": "Cupboard (Rum Deal)"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "3/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -218839,6 +218925,14 @@
   },
   {
     "dropSources": [
+      {
+        "dropLevel": "20",
+        "dropType": "hunter",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Always",
+        "source": "Bush (Neypotzli, scenery)"
+      },
       {
         "dropLevel": "20",
         "dropType": "hunter",
@@ -238853,7 +238947,7 @@
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "Once",
-        "source": "Skeleton (The Graveyard, scenery)"
+        "source": "Skeleton (The Graveyard, scenery)#Scratched note"
       }
     ],
     "group": "Scratched note",
@@ -239527,12 +239621,12 @@
         "source": "Camping Equipment (The Garden of Death)"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "55",
@@ -239557,12 +239651,12 @@
         "source": "Cupboard (Rum Deal)"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "2/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -242137,12 +242231,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/512",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/512",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       }
     ],
     "group": "Siren's staff",
@@ -246632,12 +246734,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/606.8",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -260449,12 +260551,12 @@
         "source": "Enclave guard"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/303.4",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
@@ -262424,7 +262526,7 @@
         "dropType": "thieving",
         "quantityHigh": 1,
         "quantityLow": 1,
-        "rarity": "80/100",
+        "rarity": "4/5",
         "source": "Chest (Prison of R\u00e6un)"
       }
     ],
@@ -264698,12 +264800,12 @@
         "source": "Dire gryphon"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 2,
         "quantityLow": 1,
         "rarity": "1/151.7",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -265466,7 +265568,7 @@
       {
         "dropLevel": "64",
         "dropType": "mining",
-        "quantityHigh": 4,
+        "quantityHigh": 3,
         "quantityLow": 1,
         "rarity": "Always",
         "source": "Amalgamation"
@@ -271449,12 +271551,12 @@
         "source": "Dire gryphon"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 2,
         "quantityLow": 1,
         "rarity": "1/75.9",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "",
@@ -277194,12 +277296,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/1,088",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,088",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Ultor vestige",
@@ -284392,12 +284502,20 @@
   {
     "dropSources": [
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/768",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/768",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       }
     ],
     "group": "Venator vestige",
@@ -286837,36 +286955,68 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,160",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,160",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       },
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,304",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,304",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       },
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/1,536",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,536",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       },
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/3,264",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/3,264",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Virtus mask",
@@ -286875,36 +287025,68 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,160",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,160",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       },
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,304",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,304",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       },
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/1,536",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,536",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       },
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/3,264",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/3,264",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Virtus robe bottom",
@@ -286913,36 +287095,68 @@
   {
     "dropSources": [
       {
-        "dropLevel": "538,758,1099",
+        "dropLevel": "1099",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,160",
+        "source": "Duke Sucellus#Awakened"
+      },
+      {
+        "dropLevel": "758",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,160",
-        "source": "Duke Sucellus"
+        "source": "Duke Sucellus#Normal"
       },
       {
-        "dropLevel": "593,798,1157",
+        "dropLevel": "1157",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/2,304",
+        "source": "The Leviathan#Awakened"
+      },
+      {
+        "dropLevel": "798",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/2,304",
-        "source": "The Leviathan"
+        "source": "The Leviathan#Normal"
       },
       {
-        "dropLevel": "587,791,1146",
+        "dropLevel": "1146",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/1,536",
+        "source": "The Whisperer#Awakened"
+      },
+      {
+        "dropLevel": "791",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/1,536",
-        "source": "The Whisperer"
+        "source": "The Whisperer#Normal"
       },
       {
-        "dropLevel": "572,784,1136",
+        "dropLevel": "1136",
+        "dropType": "combat",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "3/3,264",
+        "source": "Vardorvis#Awakened"
+      },
+      {
+        "dropLevel": "784",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/3,264",
-        "source": "Vardorvis"
+        "source": "Vardorvis#Normal"
       }
     ],
     "group": "Virtus robe top",
@@ -289605,12 +289819,12 @@
   {
     "dropSources": [
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/128",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       }
     ],
     "group": "Watering can",
@@ -290080,12 +290294,12 @@
         "source": "Extra supply crate"
       },
       {
-        "dropLevel": "",
+        "dropLevel": "7",
         "dropType": "combat",
         "quantityHigh": 1,
         "quantityLow": 1,
         "rarity": "1/606.8",
-        "source": "Farmer#Members"
+        "source": "Farmer#Members-only"
       },
       {
         "dropLevel": "61,64,70,72,77,100,130",
