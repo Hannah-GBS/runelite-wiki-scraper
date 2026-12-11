@@ -139,7 +139,7 @@
       "version": "Horrible"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -163,7 +163,7 @@
       "version": "Horrible"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -187,7 +187,7 @@
       "version": "Horrible"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -211,7 +211,7 @@
       "version": "Horrible"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -235,7 +235,7 @@
       "version": "Horrible"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -259,7 +259,7 @@
       "version": "Hot"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -283,7 +283,7 @@
       "version": "Warm"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -338,7 +338,7 @@
       "version": "Full"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "The Overseer",
@@ -654,7 +654,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -4904,7 +4904,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -4927,7 +4927,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -4950,7 +4950,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Obelisk of Air",
@@ -5197,7 +5197,8 @@
       "name": "Airtight pot",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "facilities": "Exposed altar",
@@ -5238,7 +5239,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Mixing vessel",
@@ -5263,7 +5264,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -5284,7 +5285,8 @@
       "name": "Alco-chunks",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -5305,7 +5307,8 @@
       "name": "Alco-chunks",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -5326,7 +5329,8 @@
       "name": "Alco-chunks",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -5347,7 +5351,8 @@
       "name": "Alco-chunks",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -6104,7 +6109,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -6571,7 +6576,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -7138,7 +7143,7 @@
       "quantity": "5000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Pestle and mortar"
   },
   {
@@ -7156,7 +7161,7 @@
       "quantity": "50000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Pestle and mortar"
   },
   {
@@ -7202,7 +7207,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -7256,7 +7261,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Strange Machine (wyvern shield)|Strange Machine",
@@ -7558,7 +7563,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -8469,7 +8474,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -8574,7 +8579,7 @@
       "subtxt": "Abbot Langley"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -8611,7 +8616,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Hammer"
   },
   {
@@ -8672,7 +8677,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -9138,7 +9143,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -9160,7 +9165,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -9777,7 +9782,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Astral Altar",
@@ -10075,7 +10080,7 @@
         "name": "Ranged"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10104,7 +10109,7 @@
         "name": "Ranged"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10131,7 +10136,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10158,7 +10163,31 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy avantoe.png",
+        "name": "Grimy avantoe",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Avantoe.png",
+      "name": "Avantoe",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "10",
+        "level": "48",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
   },
   {
     "materials": [
@@ -10199,31 +10228,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy avantoe.png",
-        "name": "Grimy avantoe",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Avantoe.png",
-      "name": "Avantoe",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "10",
-        "level": "48",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -10314,7 +10319,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10474,7 +10479,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10554,7 +10559,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10594,7 +10599,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10674,7 +10679,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -10754,7 +10759,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -11028,7 +11033,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -11139,7 +11144,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -11162,7 +11167,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -11320,7 +11325,7 @@
       "subtxt": "Tablet"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "1"
   },
   {
     "materials": [
@@ -11345,7 +11350,7 @@
         "quantity": "27"
       }
     ],
-    "members": true,
+    "members": false,
     "output": {
       "image": "Banana.png",
       "name": "Banana",
@@ -11360,7 +11365,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": ""
+    "ticks": "1"
   },
   {
     "materials": [
@@ -11621,7 +11626,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Ancient Forge",
@@ -12777,7 +12782,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -13027,7 +13032,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Zooknock",
@@ -13050,7 +13055,25 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "facilities": "Barrel (beer)",
+    "materials": [
+      {
+        "image": "Beer glass.png",
+        "name": "Beer glass",
+        "quantity": "1"
+      }
+    ],
+    "members": false,
+    "output": {
+      "image": "Beer.png",
+      "name": "Beer",
+      "quantity": "1"
+    },
+    "skills": [],
+    "ticks": "1"
   },
   {
     "materials": [
@@ -13076,6 +13099,24 @@
     ],
     "ticks": "3",
     "tools": "Glassblowing pipe"
+  },
+  {
+    "facilities": "Barrel (beer)",
+    "materials": [
+      {
+        "image": "Tankard.png",
+        "name": "Tankard",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Beer tankard.png",
+      "name": "Beer tankard",
+      "quantity": "1"
+    },
+    "skills": [],
+    "ticks": "1"
   },
   {
     "materials": [
@@ -13229,7 +13270,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -13313,7 +13354,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -13408,7 +13449,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -13828,7 +13869,8 @@
       "name": "Black coffin",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -14371,7 +14413,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Hammer"
   },
   {
@@ -15018,7 +15060,7 @@
     "output": {
       "image": "Blade of Saeldor.png",
       "name": "Blade of Saeldor",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">80,380,642</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">77,372,888</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -17654,7 +17696,7 @@
         "name": "Prayer"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Exposed altar",
@@ -17993,7 +18035,25 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "facilities": "Fountain (Darkmeyer)",
+    "materials": [
+      {
+        "image": "Beer glass.png",
+        "name": "Beer glass",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Blood pint.png",
+      "name": "Blood pint",
+      "quantity": "1"
+    },
+    "skills": [],
+    "ticks": "1"
   },
   {
     "materials": [
@@ -18204,7 +18264,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -18432,7 +18492,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": ""
   },
   {
@@ -20715,7 +20775,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -20738,7 +20798,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Demon lectern",
@@ -21104,7 +21164,7 @@
     "output": {
       "image": "Bow of Faerdhinen.png",
       "name": "Bow of Faerdhinen",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">76,298,213</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">76,657,349</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -22501,7 +22561,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Spinning wheel",
@@ -22602,7 +22662,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Pottery Oven",
@@ -23029,7 +23089,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Workbench (Trouble Brewing)",
@@ -24406,7 +24466,8 @@
       "name": "Bronze coffin",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -25379,7 +25440,7 @@
       "txt": "Bronze key"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Bronze wire (Recruitment Drive)"
   },
   {
@@ -25400,7 +25461,7 @@
       "txt": "Bronze key"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel (Recruitment Drive)"
   },
   {
@@ -25421,7 +25482,7 @@
       "txt": "Bronze key"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife (Recruitment Drive)"
   },
   {
@@ -27190,7 +27251,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Water",
@@ -27796,7 +27857,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -27895,7 +27956,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -27920,7 +27981,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -28761,7 +28822,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -28786,7 +28847,7 @@
         "name": "Firemaking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Tinderbox"
   },
   {
@@ -29225,7 +29286,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29250,7 +29311,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29275,7 +29336,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29300,7 +29361,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29325,7 +29386,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29350,7 +29411,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -29375,7 +29436,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -29500,7 +29561,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -30225,7 +30286,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -30320,6 +30381,30 @@
         "image": "Grimy cadantine.png",
         "name": "Grimy cadantine",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Cadantine.png",
+      "name": "Cadantine",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "12.5",
+        "level": "65",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy cadantine.png",
+        "name": "Grimy cadantine",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -30353,31 +30438,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy cadantine.png",
-        "name": "Grimy cadantine",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Cadantine.png",
-      "name": "Cadantine",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "12.5",
-        "level": "65",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -31117,7 +31178,7 @@
         "name": "Firemaking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -31147,7 +31208,7 @@
         "name": "Firemaking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -31178,7 +31239,7 @@
         "name": "Firemaking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -31209,7 +31270,7 @@
         "name": "Firemaking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Furnace",
@@ -31234,7 +31295,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Ammo mould"
   },
   {
@@ -31393,7 +31454,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Forestry Shop",
@@ -31471,7 +31532,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Charcoal"
   },
   {
@@ -31496,7 +31557,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Charcoal"
   },
   {
@@ -31521,7 +31582,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Charcoal"
   },
   {
@@ -32653,7 +32714,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -32692,7 +32753,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -33186,7 +33247,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Blast Furnace Foreman",
@@ -33222,7 +33283,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Brewery",
@@ -33405,7 +33466,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -33858,7 +33919,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -34128,7 +34189,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Conductor mould"
   },
   {
@@ -35936,7 +35997,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cosmic Altar",
@@ -38230,7 +38291,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Singing Bowl (The Gauntlet)",
@@ -38450,7 +38511,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -41457,7 +41518,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Singing Bowl (The Gauntlet)",
@@ -42968,7 +43029,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Singing Bowl (The Gauntlet)",
@@ -43139,7 +43200,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43460,7 +43521,7 @@
       "version": "Milky"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43483,7 +43544,7 @@
       "version": "Milky"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43505,7 +43566,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43527,7 +43588,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43550,7 +43611,7 @@
       "version": "Milky"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43579,7 +43640,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43645,7 +43706,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43667,7 +43728,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -43696,7 +43757,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Water",
@@ -44108,7 +44169,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -44155,7 +44216,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -44249,7 +44310,7 @@
       "version": "Blue"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -44273,7 +44334,7 @@
       "version": "Green"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -44297,7 +44358,7 @@
       "version": "White"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -44321,7 +44382,7 @@
       "version": "Yellow"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nigel",
@@ -44344,7 +44405,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -44805,7 +44866,7 @@
       "quantity": "10000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Furnace",
@@ -46745,7 +46806,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Patchy",
@@ -46915,7 +46976,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -47501,7 +47562,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -47545,7 +47606,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -47589,7 +47650,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -48308,7 +48369,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -48352,7 +48413,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Otto Godblessed",
@@ -48756,7 +48817,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49015,7 +49076,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49037,7 +49098,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49059,7 +49120,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49081,7 +49142,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Dragon forge",
@@ -49116,7 +49177,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Hammer"
   },
   {
@@ -49139,7 +49200,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49183,7 +49244,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49227,7 +49288,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49289,7 +49350,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -49525,7 +49586,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Hammer"
   },
   {
@@ -49570,7 +49631,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -50197,7 +50258,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -50342,7 +50403,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Loom",
@@ -50478,7 +50539,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Earth Altar",
@@ -50798,6 +50859,30 @@
         "image": "Grimy dwarf weed.png",
         "name": "Grimy dwarf weed",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Dwarf weed.png",
+      "name": "Dwarf weed",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "13.8",
+        "level": "70",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy dwarf weed.png",
+        "name": "Grimy dwarf weed",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -50831,31 +50916,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy dwarf weed.png",
-        "name": "Grimy dwarf weed",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Dwarf weed.png",
-      "name": "Dwarf weed",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "13.8",
-        "level": "70",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -51289,7 +51350,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -51341,7 +51402,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -51364,7 +51425,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Obelisk of Earth",
@@ -51699,7 +51760,8 @@
       "name": "Echo boots",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -52026,7 +52088,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -52061,7 +52123,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -52213,7 +52275,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -52235,7 +52297,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Runic Altar",
@@ -52682,7 +52744,7 @@
       "subtxt": "Abbot Langley"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -54481,6 +54543,80 @@
     "ticks": "3"
   },
   {
+    "facilities": "Singing bowl",
+    "materials": [
+      {
+        "image": "Blade of Saeldor (inactive).png",
+        "name": "Blade of Saeldor",
+        "quantity": "1",
+        "version": "Inactive"
+      },
+      {
+        "image": "Crystal shard.png",
+        "name": "Crystal shard",
+        "quantity": "250"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Enhanced crystal weapon seed.png",
+      "name": "Enhanced crystal weapon seed",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "0",
+        "level": "82",
+        "name": "Smithing"
+      },
+      {
+        "boostable": "Yes",
+        "experience": "0",
+        "level": "82",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "5"
+  },
+  {
+    "facilities": "Singing bowl",
+    "materials": [
+      {
+        "image": "Bow of Faerdhinen (inactive).png",
+        "name": "Bow of Faerdhinen",
+        "quantity": "1",
+        "version": "Inactive"
+      },
+      {
+        "image": "Crystal shard.png",
+        "name": "Crystal shard",
+        "quantity": "250"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Enhanced crystal weapon seed.png",
+      "name": "Enhanced crystal weapon seed",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "0",
+        "level": "82",
+        "name": "Smithing"
+      },
+      {
+        "boostable": "Yes",
+        "experience": "0",
+        "level": "82",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "5"
+  },
+  {
     "materials": [
       {
         "image": "Basic quetzal whistle.png",
@@ -54551,7 +54687,7 @@
       "quantity": "3"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -54668,7 +54804,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Singing bowl",
@@ -55611,7 +55747,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -55659,7 +55795,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Forestry Shop",
@@ -56080,7 +56216,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -56103,7 +56239,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -56155,7 +56291,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -58720,7 +58856,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -58742,7 +58878,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -58792,7 +58928,7 @@
       "quantity": "100"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -58985,7 +59121,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Needle"
   },
   {
@@ -59013,7 +59149,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Needle"
   },
   {
@@ -59041,7 +59177,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Needle"
   },
   {
@@ -60168,7 +60304,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -60623,7 +60759,8 @@
       "name": "Gold coffin",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -60823,7 +60960,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Monument",
@@ -60842,7 +60979,7 @@
       "txt": "Golden feather"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Monument",
@@ -60860,7 +60997,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Monument",
@@ -60878,7 +61015,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Forestry Shop",
@@ -60914,7 +61051,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -61020,7 +61157,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Spinning wheel",
@@ -61135,7 +61272,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Zooknock",
@@ -61158,7 +61295,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fancy Clothes Store",
@@ -61875,7 +62012,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -61922,7 +62059,7 @@
       "version": "Clamp"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -62709,6 +62846,7 @@
         "name": "Fletching"
       }
     ],
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -63437,7 +63575,31 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy guam leaf.png",
+        "name": "Grimy guam leaf",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Guam leaf.png",
+      "name": "Guam leaf",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "2.5",
+        "level": "3",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
   },
   {
     "materials": [
@@ -63478,31 +63640,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy guam leaf.png",
-        "name": "Grimy guam leaf",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Guam leaf.png",
-      "name": "Guam leaf",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "2.5",
-        "level": "3",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -63620,7 +63758,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -63649,7 +63787,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -63678,7 +63816,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -63725,7 +63863,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Workbench (Guardians of the Rift)",
@@ -65241,6 +65379,30 @@
         "image": "Grimy harralander.png",
         "name": "Grimy harralander",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Harralander.png",
+      "name": "Harralander",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "6.3",
+        "level": "20",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy harralander.png",
+        "name": "Grimy harralander",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -65274,31 +65436,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy harralander.png",
-        "name": "Grimy harralander",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Harralander.png",
-      "name": "Harralander",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "6.3",
-        "level": "20",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -66158,7 +66296,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -67158,6 +67296,30 @@
         "image": "Grimy huasca.png",
         "name": "Grimy huasca",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Huasca.png",
+      "name": "Huasca",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "11.8",
+        "level": "58",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy huasca.png",
+        "name": "Grimy huasca",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -67191,31 +67353,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy huasca.png",
-        "name": "Grimy huasca",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Huasca.png",
-      "name": "Huasca",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "11.8",
-        "level": "58",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -67542,7 +67680,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -67632,7 +67770,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -67809,7 +67947,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nigel",
@@ -67832,7 +67970,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -67909,7 +68047,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nigel",
@@ -67932,7 +68070,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -68009,7 +68147,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nigel",
@@ -68032,7 +68170,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -68980,7 +69118,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -69009,7 +69147,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -69210,7 +69348,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": ""
   },
   {
@@ -69267,7 +69405,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": ""
   },
   {
@@ -69446,7 +69584,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": ""
   },
   {
@@ -69591,7 +69729,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -69703,7 +69841,31 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy irit leaf.png",
+        "name": "Grimy irit leaf",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Irit leaf.png",
+      "name": "Irit leaf",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "8.8",
+        "level": "40",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
   },
   {
     "materials": [
@@ -69744,31 +69906,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy irit leaf.png",
-        "name": "Grimy irit leaf",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Irit leaf.png",
-      "name": "Irit leaf",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "8.8",
-        "level": "40",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -71616,7 +71754,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -73221,7 +73359,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -73587,7 +73725,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Pestle and mortar"
   },
   {
@@ -73636,7 +73774,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Zooknock",
@@ -73659,7 +73797,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -74480,7 +74618,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -74515,7 +74653,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -74550,7 +74688,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -74636,7 +74774,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -74662,6 +74800,30 @@
       }
     ],
     "ticks": "4"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy kwuarm.png",
+        "name": "Grimy kwuarm",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Kwuarm.png",
+      "name": "Kwuarm",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "11.3",
+        "level": "54",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
   },
   {
     "materials": [
@@ -74702,31 +74864,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy kwuarm.png",
-        "name": "Grimy kwuarm",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Kwuarm.png",
-      "name": "Kwuarm",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "11.3",
-        "level": "54",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -74902,6 +75040,30 @@
         "image": "Grimy lantadyme.png",
         "name": "Grimy lantadyme",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Lantadyme.png",
+      "name": "Lantadyme",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "13.1",
+        "level": "67",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy lantadyme.png",
+        "name": "Grimy lantadyme",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -74935,31 +75097,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy lantadyme.png",
-        "name": "Grimy lantadyme",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Lantadyme.png",
-      "name": "Lantadyme",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "13.1",
-        "level": "67",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -75571,7 +75709,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Shipwrights' Workbench",
@@ -75724,7 +75862,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fancy Clothes Store",
@@ -75897,7 +76035,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -75920,7 +76058,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -75967,7 +76105,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire Altar",
@@ -76339,7 +76477,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Law Altar",
@@ -77115,7 +77253,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -77321,7 +77459,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -77381,7 +77519,7 @@
       "quantity": "100"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -77401,7 +77539,7 @@
       "subtxt": "Pet rock"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Pet rock"
   },
   {
@@ -77530,7 +77668,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -77623,7 +77761,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -78284,7 +78422,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Earth Altar",
@@ -78310,7 +78448,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Air Altar",
@@ -78335,7 +78473,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Air Altar, Fire Altar",
@@ -78361,7 +78499,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire Altar",
@@ -78387,7 +78525,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Air Altar, Fire Altar, Water Altar",
@@ -78413,7 +78551,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Water Altar",
@@ -78439,7 +78577,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -79084,7 +79222,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -79237,7 +79375,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -80151,7 +80289,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Extract orifice",
@@ -80517,7 +80655,7 @@
       "version": "Burnt"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -80537,7 +80675,7 @@
       "version": "Normal"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Mixing vessel",
@@ -80567,7 +80705,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -80646,7 +80784,31 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy marrentill.png",
+        "name": "Grimy marrentill",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Marrentill.png",
+      "name": "Marrentill",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "3.8",
+        "level": "5",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
   },
   {
     "materials": [
@@ -80687,31 +80849,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy marrentill.png",
-        "name": "Grimy marrentill",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Marrentill.png",
-      "name": "Marrentill",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "3.8",
-        "level": "5",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -81259,7 +81397,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Chaos Altar",
@@ -81598,7 +81736,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Mixing vessel",
@@ -81628,7 +81766,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -81715,7 +81853,7 @@
       "version": "Head"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": ""
   },
   {
@@ -85009,7 +85147,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -85876,7 +86014,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -85907,7 +86045,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -85938,7 +86076,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -85969,7 +86107,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -86000,7 +86138,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -86031,7 +86169,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -86062,7 +86200,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -86093,7 +86231,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -86415,7 +86553,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -87935,7 +88073,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -87959,7 +88097,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -87983,7 +88121,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88006,7 +88144,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88029,7 +88167,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88052,7 +88190,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -88098,7 +88236,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88122,7 +88260,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88146,7 +88284,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88170,7 +88308,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88194,7 +88332,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88218,7 +88356,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88241,7 +88379,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88264,7 +88402,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88287,7 +88425,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88311,7 +88449,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88335,7 +88473,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88359,7 +88497,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88382,7 +88520,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88405,7 +88543,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -88428,7 +88566,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -88496,7 +88634,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88520,7 +88658,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88544,7 +88682,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88568,7 +88706,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88592,7 +88730,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88616,7 +88754,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -88638,7 +88776,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Mixing vessel",
@@ -88668,7 +88806,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88692,7 +88830,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88716,7 +88854,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88740,7 +88878,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88764,7 +88902,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88788,7 +88926,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88812,7 +88950,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -88880,7 +89018,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88904,7 +89042,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88928,7 +89066,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88952,7 +89090,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -88976,7 +89114,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89000,7 +89138,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -89022,7 +89160,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89046,7 +89184,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89070,7 +89208,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89094,7 +89232,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -89117,7 +89255,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -89140,7 +89278,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -89163,7 +89301,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89187,7 +89325,7 @@
       "subtxt": "Elite Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89211,7 +89349,7 @@
       "subtxt": "Hard Kandarin Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Thormac",
@@ -89235,7 +89373,7 @@
       "subtxt": "No Diary"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -89406,7 +89544,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -90333,7 +90471,7 @@
         "name": "Hunter"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -90358,7 +90496,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire",
@@ -90383,7 +90521,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -90405,7 +90543,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -90475,7 +90613,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Zooknock",
@@ -90498,7 +90636,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -90562,7 +90700,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -91295,7 +91433,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -91317,7 +91455,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -91415,7 +91553,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -91520,7 +91658,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -93539,7 +93677,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Blood Altar",
@@ -94468,7 +94606,7 @@
       "version": "Burnt bones, cooked paste"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -94492,7 +94630,7 @@
       "version": "Burnt bones, raw paste"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -94516,7 +94654,7 @@
       "version": "Normal bones, cooked paste"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -94540,7 +94678,7 @@
       "version": "Normal bones, raw paste"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Dairy churn",
@@ -94613,7 +94751,7 @@
       "subtxt": "Tablet"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -94653,7 +94791,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -96239,7 +96377,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -96458,7 +96596,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -96600,7 +96738,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Rat poison"
   },
   {
@@ -96879,7 +97017,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -96963,7 +97101,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -96994,7 +97132,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -97038,7 +97176,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -98779,6 +98917,30 @@
       {
         "image": "Grimy ranarr weed.png",
         "name": "Grimy ranarr weed",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Ranarr weed.png",
+      "name": "Ranarr weed",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "7.5",
+        "level": "25",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy ranarr weed.png",
+        "name": "Grimy ranarr weed",
         "quantity": "27"
       },
       {
@@ -98813,31 +98975,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy ranarr weed.png",
-        "name": "Grimy ranarr weed",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Ranarr weed.png",
-      "name": "Ranarr weed",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "7.5",
-        "level": "25",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -99159,7 +99297,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -99345,7 +99483,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -100480,7 +100618,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -101152,7 +101290,7 @@
       "quantity": "16000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -101170,7 +101308,7 @@
       "quantity": "1000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -101188,7 +101326,7 @@
       "quantity": "8000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -101206,7 +101344,7 @@
       "quantity": "32000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -101224,7 +101362,7 @@
       "quantity": "4000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -101242,7 +101380,7 @@
       "quantity": "2000"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -102103,7 +102241,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Forestry Shop",
@@ -102230,7 +102368,7 @@
       "version": "Blue"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -102253,7 +102391,7 @@
       "version": "Green"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -102276,7 +102414,7 @@
       "version": "Red"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -102298,7 +102436,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Needle"
   },
   {
@@ -102321,7 +102459,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Needle"
   },
   {
@@ -102345,7 +102483,7 @@
       "version": "Blue"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -102368,7 +102506,7 @@
       "version": "Green"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -102391,7 +102529,7 @@
       "version": "Red"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -103799,7 +103937,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -103825,7 +103963,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -103907,7 +104045,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -103933,7 +104071,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife"
   },
   {
@@ -104854,7 +104992,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -106609,7 +106747,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -106657,7 +106795,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -106679,7 +106817,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -106701,7 +106839,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -108125,7 +108263,7 @@
       "quantitynote": "3 sandworms on average; ranges from 1 to 5."
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Spade"
   },
   {
@@ -108471,7 +108609,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -109557,7 +109695,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -109633,7 +109771,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -110032,7 +110170,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -111634,7 +111772,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire altar (Flamtaer)",
@@ -111661,7 +111799,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire altar (Flamtaer)",
@@ -111688,7 +111826,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire altar (Flamtaer)",
@@ -112213,7 +112351,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -113596,7 +113734,8 @@
       "name": "Silver coffin",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -113658,7 +113797,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Furnace",
@@ -113693,7 +113832,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Rod mould"
   },
   {
@@ -114035,7 +114174,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -114316,7 +114455,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -114964,7 +115103,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Dunstan",
@@ -115070,7 +115209,7 @@
         "name": "Smithing"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -115434,7 +115573,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -115457,7 +115596,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -115523,7 +115662,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fire Altar",
@@ -115852,7 +115991,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Tinderbox"
   },
   {
@@ -115878,7 +116017,7 @@
         "name": "Agility"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -116502,6 +116641,30 @@
         "image": "Grimy snapdragon.png",
         "name": "Grimy snapdragon",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Snapdragon.png",
+      "name": "Snapdragon",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "11.8",
+        "level": "59",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy snapdragon.png",
+        "name": "Grimy snapdragon",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -116535,31 +116698,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy snapdragon.png",
-        "name": "Grimy snapdragon",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Snapdragon.png",
-      "name": "Snapdragon",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "11.8",
-        "level": "59",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -116838,7 +116977,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -117191,7 +117330,7 @@
         "name": "Runecraft"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -117291,7 +117430,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Soul Altar (Kourend)",
@@ -117442,7 +117581,7 @@
       "subtxt": "Abbot Langley"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -117798,7 +117937,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -118630,7 +118769,7 @@
       "subtxt": "Ectofuntus"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Swampy sink",
@@ -118649,7 +118788,7 @@
       "subtxt": "Swampy sink"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Ectofuntus",
@@ -118668,7 +118807,7 @@
       "subtxt": "Ectofuntus"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Swampy sink",
@@ -118687,7 +118826,7 @@
       "subtxt": "Swampy sink"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Ectofuntus",
@@ -118706,7 +118845,7 @@
       "subtxt": "Ectofuntus"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Swampy sink",
@@ -118725,7 +118864,7 @@
       "subtxt": "Swampy sink"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Ectofuntus",
@@ -118744,7 +118883,7 @@
       "subtxt": "Ectofuntus"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Swampy sink",
@@ -118763,7 +118902,7 @@
       "subtxt": "Swampy sink"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Ectofuntus",
@@ -118782,7 +118921,7 @@
       "subtxt": "Ectofuntus"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Swampy sink",
@@ -118801,7 +118940,7 @@
       "subtxt": "Swampy sink"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Fancy Clothes Store",
@@ -118986,7 +119125,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -119008,7 +119147,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119026,7 +119165,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119044,7 +119183,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119062,7 +119201,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119080,7 +119219,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119098,7 +119237,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119116,7 +119255,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119134,7 +119273,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119152,7 +119291,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119170,7 +119309,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119188,7 +119327,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119206,7 +119345,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -119224,7 +119363,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -119410,7 +119549,8 @@
       "name": "Star-face",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -119462,7 +119602,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -119484,7 +119624,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Water Altar",
@@ -120716,7 +120856,8 @@
       "name": "Steel coffin",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -123911,7 +124052,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -123934,7 +124075,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -123957,7 +124098,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -123980,7 +124121,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -124372,7 +124513,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -124443,7 +124584,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Taxidermist",
@@ -125467,7 +125608,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -125489,7 +125630,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -125511,7 +125652,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -125936,7 +126077,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -126038,7 +126179,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nature Altar",
@@ -126313,6 +126454,30 @@
         "image": "Grimy tarromin.png",
         "name": "Grimy tarromin",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Tarromin.png",
+      "name": "Tarromin",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "5",
+        "level": "11",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy tarromin.png",
+        "name": "Grimy tarromin",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -126346,31 +126511,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy tarromin.png",
-        "name": "Grimy tarromin",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Tarromin.png",
-      "name": "Tarromin",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "5",
-        "level": "11",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -127282,7 +127423,7 @@
       "version": "Tin and copper"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127306,7 +127447,7 @@
       "version": "Gypsum"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127330,7 +127471,7 @@
       "version": "Hardening"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127354,7 +127495,7 @@
       "version": "Copper"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127378,7 +127519,7 @@
       "version": "Tin"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127398,7 +127539,7 @@
       "version": "Impression"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Bronze wire (Recruitment Drive)"
   },
   {
@@ -127419,7 +127560,7 @@
       "version": "Impression"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel (Recruitment Drive)"
   },
   {
@@ -127440,7 +127581,7 @@
       "version": "Impression"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Knife (Recruitment Drive)"
   },
   {
@@ -127461,7 +127602,7 @@
       "version": "Key"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -127485,7 +127626,7 @@
       "version": "Tin and copper"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -127564,6 +127705,30 @@
         "image": "Grimy toadflax.png",
         "name": "Grimy toadflax",
         "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Toadflax.png",
+      "name": "Toadflax",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "8",
+        "level": "30",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy toadflax.png",
+        "name": "Grimy toadflax",
+        "quantity": "1"
       },
       {
         "image": "Earth rune.png",
@@ -127597,31 +127762,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy toadflax.png",
-        "name": "Grimy toadflax",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Toadflax.png",
-      "name": "Toadflax",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "8",
-        "level": "30",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -128147,6 +128288,30 @@
       {
         "image": "Grimy torstol.png",
         "name": "Grimy torstol",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Torstol.png",
+      "name": "Torstol",
+      "quantity": "1"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "15",
+        "level": "75",
+        "name": "Herblore"
+      }
+    ],
+    "ticks": "0"
+  },
+  {
+    "materials": [
+      {
+        "image": "Grimy torstol.png",
+        "name": "Grimy torstol",
         "quantity": "27"
       },
       {
@@ -128181,31 +128346,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
-  },
-  {
-    "materials": [
-      {
-        "image": "Grimy torstol.png",
-        "name": "Grimy torstol",
-        "quantity": "1"
-      }
-    ],
-    "members": true,
-    "output": {
-      "image": "Torstol.png",
-      "name": "Torstol",
-      "quantity": "1"
-    },
-    "skills": [
-      {
-        "boostable": "Yes",
-        "experience": "15",
-        "level": "75",
-        "name": "Herblore"
-      }
-    ],
-    "ticks": "0"
+    "ticks": "8"
   },
   {
     "materials": [
@@ -128488,7 +128629,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crafting table 4",
@@ -128711,7 +128852,8 @@
       "name": "Tree skirt",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -128742,7 +128884,8 @@
       "name": "Tree top",
       "quantity": "1"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "materials": [
@@ -128780,7 +128923,8 @@
       "quantity": "1",
       "version": "Charged"
     },
-    "skills": []
+    "skills": [],
+    "ticks": "?"
   },
   {
     "facilities": "Lieve McCracken",
@@ -128880,7 +129024,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -128912,7 +129056,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -129053,7 +129197,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -129456,7 +129600,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -129478,7 +129622,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -129500,7 +129644,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Extract orifice",
@@ -129720,7 +129864,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Laidee Gnonock",
@@ -129904,7 +130048,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Spade"
   },
   {
@@ -131823,7 +131967,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -131852,7 +131996,7 @@
         "name": "Fletching"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -132147,7 +132291,7 @@
       "version": "Uncharged"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -132414,7 +132558,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Water",
@@ -132458,7 +132602,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -132668,7 +132812,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Nigel",
@@ -132691,7 +132835,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -132713,7 +132857,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -132831,7 +132975,7 @@
         "name": "Herblore"
       }
     ],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Cooking range",
@@ -132920,7 +133064,7 @@
         "name": "Crafting"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Chisel"
   },
   {
@@ -133372,7 +133516,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -133395,7 +133539,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Crystal ball space",
@@ -133418,7 +133562,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -134491,7 +134635,7 @@
         "name": "Farming"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Watering can"
   },
   {
@@ -135117,7 +135261,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -135390,7 +135534,7 @@
         "name": "Cooking"
       }
     ],
-    "ticks": "",
+    "ticks": "?",
     "tools": "Gnome spice"
   },
   {
@@ -135471,7 +135615,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Wrath Altar",
@@ -135608,7 +135752,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -135631,7 +135775,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Bone grinder",
@@ -135654,7 +135798,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -136812,7 +136956,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137291,7 +137435,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Anvil",
@@ -137408,7 +137552,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "facilities": "Zooknock",
@@ -137431,7 +137575,7 @@
       "quantity": "1"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137448,7 +137592,7 @@
       "quantity": "20000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137492,7 +137636,7 @@
       "quantity": "20000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137509,7 +137653,7 @@
       "quantity": "20000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137526,7 +137670,7 @@
       "quantity": "20000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   },
   {
     "materials": [
@@ -137544,6 +137688,6 @@
       "quantity": "20000"
     },
     "skills": [],
-    "ticks": ""
+    "ticks": "?"
   }
 ]

@@ -6970,6 +6970,14 @@
         "mapID": "0",
         "name": "Keg",
         "plane": "1"
+      },
+      {
+        "coords": "3793,2872",
+        "isMembers": true,
+        "location": "Harmony Island - 2nd floor of crashed ship",
+        "mapID": "0",
+        "name": "Keg",
+        "plane": "2"
       }
     ]
   },
@@ -10773,17 +10781,17 @@
     "group": "Sunbeam ale",
     "spawns": [
       {
-        "coords": "1378,2934",
+        "coords": "1376,2960",
         "isMembers": true,
-        "location": "Aldarin - Sunlight's Sanctum",
+        "location": "Aldarin - 2nd floor",
         "mapID": "0",
         "name": "Sunbeam ale",
         "plane": "0"
       },
       {
-        "coords": "1376,2960",
+        "coords": "1378,2934",
         "isMembers": true,
-        "location": "Aldarin -2nd floor",
+        "location": "Aldarin - Sunlight's Sanctum",
         "mapID": "0",
         "name": "Sunbeam ale",
         "plane": "0"
