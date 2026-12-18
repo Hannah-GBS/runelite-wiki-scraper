@@ -13175,6 +13175,22 @@
       {
         "buyPrice": "N/A",
         "currency": "Coins",
+        "name": "Pyjama bottoms",
+        "sellPrice": "0",
+        "stock": "inf",
+        "version": null
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Pyjama top",
+        "sellPrice": "0",
+        "stock": "inf",
+        "version": null
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
         "name": "Rainbow cape",
         "sellPrice": "0",
         "stock": "inf",
@@ -13768,6 +13784,14 @@
         "buyPrice": "N/A",
         "currency": "Coins",
         "name": "Woolly scarf",
+        "sellPrice": "0",
+        "stock": "inf",
+        "version": null
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Wrapping paper",
         "sellPrice": "0",
         "stock": "inf",
         "version": null
@@ -20964,55 +20988,115 @@
       {
         "currency": "Mark of Grace",
         "name": "Amylase pack",
-        "stock": "1000",
+        "stock": "50",
         "version": null
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful boots",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful cape",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful gloves",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful hood",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful legs",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       },
       {
         "buyPrice": "N/A",
         "currency": "Mark of Grace",
         "name": "Graceful top",
-        "stock": "100",
+        "stock": "inf",
         "version": "Inventory"
       }
     ],
     "location": "Rogues' Den (Burthorpe)",
     "mapID": "10137",
     "name": "Grace's Graceful Clothing",
+    "plane": "0",
+    "sellMultiplier": "1000"
+  },
+  {
+    "buyMultiplier": "800",
+    "coords": "3050,4961",
+    "isMembers": true,
+    "items": [
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful boots",
+        "sellPrice": "65,000",
+        "stock": "inf",
+        "version": "Inventory"
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful cape",
+        "sellPrice": "65,000",
+        "stock": "inf",
+        "version": "Inventory"
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful gloves",
+        "sellPrice": "50,000",
+        "stock": "inf",
+        "version": "Inventory"
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful hood",
+        "sellPrice": "60,000",
+        "stock": "inf",
+        "version": "Inventory"
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful legs",
+        "sellPrice": "100,000",
+        "stock": "inf",
+        "version": "Inventory"
+      },
+      {
+        "buyPrice": "N/A",
+        "currency": "Coins",
+        "name": "Graceful top",
+        "sellPrice": "90,000",
+        "stock": "inf",
+        "version": "Inventory"
+      }
+    ],
+    "location": "Rogues' Den (Burthorpe)",
+    "mapID": "10137",
+    "name": "Grace's Graceful Clothing After first purchase",
     "plane": "0",
     "sellMultiplier": "1000"
   },

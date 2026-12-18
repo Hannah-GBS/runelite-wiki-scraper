@@ -349,6 +349,14 @@
         "mapID": "0",
         "name": "Beer",
         "plane": "0"
+      },
+      {
+        "coords": "3188,3405",
+        "isMembers": false,
+        "location": "Varrock - 2026 Christmas event",
+        "mapID": "0",
+        "name": "Beer",
+        "plane": "0"
       }
     ]
   },
@@ -5148,6 +5156,19 @@
         "location": "Eagles' Peak Dungeon",
         "mapID": "10052",
         "name": "Feathered journal",
+        "plane": "0"
+      }
+    ]
+  },
+  {
+    "group": "Festive chocchip crunchies",
+    "spawns": [
+      {
+        "coords": "3189,3405",
+        "isMembers": false,
+        "location": "Varrock",
+        "mapID": "0",
+        "name": "Festive chocchip crunchies",
         "plane": "0"
       }
     ]

@@ -9888,19 +9888,19 @@
       {
         "image": "Headless_atlatl_dart_5.png",
         "name": "Headless atlatl dart",
-        "quantity": "20"
+        "quantity": "10"
       },
       {
         "image": "Atlatl_dart_tips_5.png",
         "name": "Atlatl dart tips",
-        "quantity": "20"
+        "quantity": "10"
       }
     ],
     "members": true,
     "output": {
       "image": "Atlatl dart.png",
       "name": "Atlatl dart",
-      "quantity": "20"
+      "quantity": "10"
     },
     "skills": [
       {
@@ -15060,7 +15060,7 @@
     "output": {
       "image": "Blade of Saeldor.png",
       "name": "Blade of Saeldor",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">77,372,888</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth <span class=\"coins inventory-image coins-1000 coins-pos\">75,693,847</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -21164,7 +21164,7 @@
     "output": {
       "image": "Bow of Faerdhinen.png",
       "name": "Bow of Faerdhinen",
-      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">76,657,349</span>.",
+      "outputnote": "Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth <span class=\"coins inventory-image coins-1000 coins-pos\">72,403,454</span>.",
       "quantity": "1"
     },
     "skills": [
@@ -30955,7 +30955,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -31000,7 +31000,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -67401,7 +67401,8 @@
     "output": {
       "image": "Hueycoatl hide body.png",
       "name": "Hueycoatl hide body",
-      "quantity": "1"
+      "quantity": "1",
+      "subtxt": "Needle"
     },
     "skills": [
       {
@@ -67413,6 +67414,32 @@
     ],
     "ticks": "3",
     "tools": "Needle"
+  },
+  {
+    "materials": [
+      {
+        "image": "Hueycoatl hide.png",
+        "name": "Hueycoatl hide",
+        "quantity": "3"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Hueycoatl hide body.png",
+      "name": "Hueycoatl hide body",
+      "quantity": "1",
+      "subtxt": "Costume needle"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "285",
+        "level": "78",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "3",
+    "tools": "Costume needle"
   },
   {
     "materials": [
@@ -67431,7 +67458,8 @@
     "output": {
       "image": "Hueycoatl hide chaps.png",
       "name": "Hueycoatl hide chaps",
-      "quantity": "1"
+      "quantity": "1",
+      "subtxt": "Needle"
     },
     "skills": [
       {
@@ -67450,6 +67478,32 @@
         "image": "Hueycoatl hide.png",
         "name": "Hueycoatl hide",
         "quantity": "2"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Hueycoatl hide chaps.png",
+      "name": "Hueycoatl hide chaps",
+      "quantity": "1",
+      "subtxt": "Costume needle"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "190",
+        "level": "77",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "3",
+    "tools": "Costume needle"
+  },
+  {
+    "materials": [
+      {
+        "image": "Hueycoatl hide.png",
+        "name": "Hueycoatl hide",
+        "quantity": "2"
       },
       {
         "image": "Thread.png",
@@ -67461,7 +67515,8 @@
     "output": {
       "image": "Hueycoatl hide coif.png",
       "name": "Hueycoatl hide coif",
-      "quantity": "1"
+      "quantity": "1",
+      "subtxt": "Needle"
     },
     "skills": [
       {
@@ -67473,6 +67528,32 @@
     ],
     "ticks": "3",
     "tools": "Needle"
+  },
+  {
+    "materials": [
+      {
+        "image": "Hueycoatl hide.png",
+        "name": "Hueycoatl hide",
+        "quantity": "2"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Hueycoatl hide coif.png",
+      "name": "Hueycoatl hide coif",
+      "quantity": "1",
+      "subtxt": "Costume needle"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "190",
+        "level": "76",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "3",
+    "tools": "Costume needle"
   },
   {
     "materials": [
@@ -67491,7 +67572,8 @@
     "output": {
       "image": "Hueycoatl hide vambraces.png",
       "name": "Hueycoatl hide vambraces",
-      "quantity": "1"
+      "quantity": "1",
+      "subtxt": "Needle"
     },
     "skills": [
       {
@@ -67503,6 +67585,32 @@
     ],
     "ticks": "3",
     "tools": "Needle"
+  },
+  {
+    "materials": [
+      {
+        "image": "Hueycoatl hide.png",
+        "name": "Hueycoatl hide",
+        "quantity": "1"
+      }
+    ],
+    "members": true,
+    "output": {
+      "image": "Hueycoatl hide vambraces.png",
+      "name": "Hueycoatl hide vambraces",
+      "quantity": "1",
+      "subtxt": "Costume needle"
+    },
+    "skills": [
+      {
+        "boostable": "Yes",
+        "experience": "95",
+        "level": "76",
+        "name": "Crafting"
+      }
+    ],
+    "ticks": "3",
+    "tools": "Costume needle"
   },
   {
     "materials": [
@@ -72547,7 +72655,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -72592,7 +72700,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -79926,7 +80034,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -79971,7 +80079,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -90937,7 +91045,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -90982,7 +91090,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -96529,7 +96637,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -96574,7 +96682,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -103008,7 +103116,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -103053,7 +103161,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -126800,7 +126908,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
@@ -126845,7 +126953,7 @@
         "name": "Magic"
       }
     ],
-    "ticks": "5"
+    "ticks": "6"
   },
   {
     "materials": [
