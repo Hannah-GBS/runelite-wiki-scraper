@@ -35212,14 +35212,6 @@
         "source": "Nex"
       },
       {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/5,600",
-        "source": "Rewards Guardian"
-      },
-      {
         "dropLevel": "182",
         "dropType": "combat",
         "quantityHigh": 1,
@@ -70401,7 +70393,7 @@
         "dropType": "combat",
         "quantityHigh": 5,
         "quantityLow": 5,
-        "rarity": "32/128",
+        "rarity": "44/128",
         "source": "Big frog#Level 24"
       },
       {
@@ -70409,7 +70401,7 @@
         "dropType": "combat",
         "quantityHigh": 15,
         "quantityLow": 15,
-        "rarity": "19/128",
+        "rarity": "25/128",
         "source": "Big frog#Level 24"
       },
       {
@@ -170050,14 +170042,6 @@
         "quantityLow": 1,
         "rarity": "1,194/5,656",
         "source": "Prison Pete#Members"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/420",
-        "source": "Rewards Guardian"
       }
     ],
     "group": "Lamp",
@@ -180562,14 +180546,6 @@
         "quantityLow": 1,
         "rarity": "1/60",
         "source": "Intricate pouch"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/1,680",
-        "source": "Rewards Guardian"
       }
     ],
     "group": "Lost bag",
@@ -265930,14 +265906,6 @@
         "quantityLow": 1,
         "rarity": "1/40",
         "source": "Intricate pouch"
-      },
-      {
-        "dropLevel": "",
-        "dropType": "reward",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/1,120",
-        "source": "Rewards Guardian"
       }
     ],
     "group": "Tarnished locket",
