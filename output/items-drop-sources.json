@@ -45347,14 +45347,6 @@
         "source": "Marble gargoyle"
       },
       {
-        "dropLevel": "304",
-        "dropType": "combat",
-        "quantityHigh": 1,
-        "quantityLow": 1,
-        "rarity": "1/60",
-        "source": "Mithril dragon"
-      },
-      {
         "dropLevel": "135",
         "dropType": "combat",
         "quantityHigh": 1,
@@ -70401,7 +70393,7 @@
         "dropType": "combat",
         "quantityHigh": 15,
         "quantityLow": 15,
-        "rarity": "25/128",
+        "rarity": "26/128",
         "source": "Big frog#Level 24"
       },
       {
@@ -276823,6 +276815,14 @@
         "quantityLow": 90,
         "rarity": "1/32",
         "source": "Barbarian Assault/Gambles#Low"
+      },
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 3,
+        "quantityLow": 3,
+        "rarity": "Once",
+        "source": "Barrel (The Graveyard)"
       },
       {
         "dropLevel": "28,38",
