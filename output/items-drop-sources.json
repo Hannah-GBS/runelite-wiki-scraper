@@ -153629,6 +153629,20 @@
   {
     "dropSources": [
       {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Always",
+        "source": "Armour crate"
+      }
+    ],
+    "group": "Group ironman helm",
+    "name": "Group ironman helm"
+  },
+  {
+    "dropSources": [
+      {
         "dropLevel": "48",
         "dropType": "combat",
         "quantityHigh": 1,
@@ -155886,6 +155900,20 @@
     ],
     "group": "Hard leather",
     "name": "Hard leather"
+  },
+  {
+    "dropSources": [
+      {
+        "dropLevel": "",
+        "dropType": "reward",
+        "quantityHigh": 1,
+        "quantityLow": 1,
+        "rarity": "Always",
+        "source": "Hardcore armour crate"
+      }
+    ],
+    "group": "Hardcore group ironman helm",
+    "name": "Hardcore group ironman helm"
   },
   {
     "dropSources": [
