@@ -8215,7 +8215,7 @@
     ],
     "location": "Lumbridge Castle basement",
     "mapID": "-1",
-    "name": "Culinaromancer's Chest (2 Subquest)",
+    "name": "Culinaromancer's Chest (2 Subquests)",
     "plane": "0",
     "sellMultiplier": "1300"
   },
@@ -11689,7 +11689,7 @@
     "plane": "0"
   },
   {
-    "coords": "3245,3200",
+    "coords": "3152,3512",
     "isMembers": true,
     "items": [
       {
@@ -11731,7 +11731,7 @@
     "plane": "0"
   },
   {
-    "coords": "3245,3200",
+    "coords": "3152,3512",
     "isMembers": true,
     "items": [
       {
@@ -13915,7 +13915,7 @@
         "buyPrice": "",
         "currency": "Coins",
         "name": "Disk of Returning",
-        "sellPrice": "21000",
+        "sellPrice": "21000{{efn|This is a fixed price and does not change with stock levels.}}",
         "stock": "7",
         "version": null
       },
@@ -20507,15 +20507,13 @@
     "sellMultiplier": "2000"
   },
   {
-    "buyMultiplier": "400",
+    "buyMultiplier": "100",
     "coords": "3477,3497",
     "isMembers": true,
     "items": [
       {
-        "buyPrice": "0",
         "currency": "Coins",
         "name": "Blood talisman",
-        "sellPrice": "8",
         "stock": "1",
         "version": null
       }
@@ -20524,7 +20522,7 @@
     "mapID": "0",
     "name": "General Store (Canifis) Demonic Pacts League",
     "plane": "0",
-    "sellMultiplier": "1300"
+    "sellMultiplier": "2000"
   },
   {
     "buyMultiplier": "700",
@@ -28711,6 +28709,84 @@
     "sellMultiplier": "1000"
   },
   {
+    "buyMultiplier": "600",
+    "coords": "3226,3254",
+    "isMembers": false,
+    "items": [
+      {
+        "currency": "Coins",
+        "name": "Bronze chainbody",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Bronze dagger",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Bronze longsword",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Bronze shortsword",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Bronze sq shield",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Hammer",
+        "stock": "5",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Iron chainbody",
+        "stock": "0",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Iron dagger",
+        "stock": "0",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Iron longsword",
+        "stock": "0",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Iron shortsword",
+        "stock": "0",
+        "version": null
+      },
+      {
+        "currency": "Coins",
+        "name": "Iron sq shield",
+        "stock": "0",
+        "version": null
+      }
+    ],
+    "location": "Lumbridge",
+    "mapID": "0",
+    "name": "Lumbridge Blacksmith",
+    "plane": "0",
+    "sellMultiplier": "1000"
+  },
+  {
     "buyMultiplier": "400",
     "coords": "3211,3247",
     "isMembers": false,
@@ -33490,7 +33566,7 @@
     "sellMultiplier": "1200"
   },
   {
-    "buyMultiplier": "700",
+    "buyMultiplier": "800",
     "coords": "1870,3288",
     "isMembers": true,
     "items": [
@@ -33503,21 +33579,18 @@
       {
         "currency": "Coins",
         "name": "Emerald",
-        "sellPrice": "750",
         "stock": "1",
         "version": null
       },
       {
         "currency": "Coins",
         "name": "Ruby",
-        "sellPrice": "1500",
         "stock": "1",
         "version": null
       },
       {
         "currency": "Coins",
         "name": "Sapphire",
-        "sellPrice": "375",
         "stock": "2",
         "version": null
       }
@@ -33526,7 +33599,7 @@
     "mapID": "0",
     "name": "Port Roberts Gem Stall",
     "plane": "0",
-    "sellMultiplier": "1000"
+    "sellMultiplier": "1500"
   },
   {
     "buyMultiplier": "400",
